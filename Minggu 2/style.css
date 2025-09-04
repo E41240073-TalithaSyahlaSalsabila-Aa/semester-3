@@ -1,0 +1,199 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #7e57c2, #ec407a, #ff7043); /* Ungu → Pink → Oranye */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 650px;
+    box-sizing: border-box;
+    margin: 20px;
+    border: 3px solid #7e57c2; /* Border ungu */
+}
+
+h2 {
+    text-align: center;
+    color: #6a1b9a;
+    margin-bottom: 10px;
+    font-size: 2.8em;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="search"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="time"],
+input[type="month"],
+input[type="week"],
+input[type="color"],
+input[type="range"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    color: #333;
+    transition: all 0.3s ease-in-out;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ec407a;
+    box-shadow: 0 0 10px rgba(236, 64, 122, 0.4);
+    background-color: #fff;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.radio-group label, .checkbox-group label {
+    font-weight: 500;
+    color: #555;
+}
+
+.button-group {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"] {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input[type="submit"] {
+    background-color: #7e57c2;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(126, 87, 194, 0.3);
+}
+
+input[type="submit"]:hover {
+    background-color: #6a1b9a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(106, 27, 154, 0.5);
+}
+
+input[type="reset"] {
+    background-color: #ff7043;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(255, 112, 67, 0.3);
+}
+
+input[type="reset"]:hover {
+    background-color: #f4511e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(244, 81, 30, 0.5);
+}
+
+input[type="button"] {
+    background-color: #ec407a;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(236, 64, 122, 0.3);
+}
+
+input[type="button"]:hover {
+    background-color: #d81b60;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(216, 27, 96, 0.5);
+}
+
+input[type="image"] {
+    border: 3px solid #7e57c2;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+input[type="image"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(126, 87, 194, 0.6);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #7e57c2;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(126, 87, 194, 0.3);
+}
+
+.back-link:hover {
+    background-color: #6a1b9a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: #333;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: top;
+}
+
+table td:first-child {
+    font-weight: bold;
+    color: #7e57c2;
+    width: 35%;
+}
